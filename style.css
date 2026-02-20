@@ -1,0 +1,61 @@
+#container{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 80px;
+}
+
+#main{
+    display: flex;
+    flex-direction: column;
+    border: 1px solid black;
+    
+    padding: 20px;
+    text-align: center;
+    background-color: #F5F5F5;
+    width: 400px;
+    height: 500px;
+    border-radius: 20px;
+}
+
+#name {
+    border-radius: 20px;
+    width: 300px;
+    height: 50px;
+    margin-left: 50px;
+}
+
+#father{
+ border-radius: 20px;
+    width: 300px;
+    height: 50px;
+    margin-left: 50px;
+
+    }
+
+    #cnic{
+ border-radius: 20px;
+    width: 300px;
+    height: 50px;
+    margin-left: 50px;
+
+    }
+
+    #course{
+        
+ border-radius: 20px;
+    width: 300px;
+    height: 50px;
+    margin-left: 50px;
+
+    
+    }
+
+
+#perform{
+    background-color: green;
+    border-radius: 20px;
+    width: 250px;
+    height: 100px;
+    margin-left: 70px;
+}
